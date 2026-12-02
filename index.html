@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آموزشگاه برتر طلوع سعادت</title>
+<meta name="description" content="آموزشگاه برتر طلوع سعادت — مشاوره تحصیلی، زبان خارجی، کامپیوتر، هنر و کلاس‌های علمی | آینده درخشان، از امروز شروع می‌شود">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+  :root{
+    --navy:#232f7d;
+    --navy-dark:#1a2361;
+    --cyan:#2fb7e8;
+    --cyan-light:#e6f7fd;
+    --ink:#22263a;
+    --muted:#5b6070;
+    --card:#ffffff;
+    --bg:#f4f6fb;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Vazirmatn','Segoe UI',Tahoma,Arial,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.9;
+  }
+  .container{max-width:860px;margin:0 auto;padding:0 16px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:linear-gradient(160deg,var(--navy) 0%,var(--navy-dark) 60%,#141b4d 100%);
+    color:#fff;
+    text-align:center;
+    padding:36px 16px 56px;
+    border-radius:0 0 36px 36px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;inset:0;
+    background:radial-gradient(circle at 85% 15%,rgba(47,183,232,.28),transparent 45%),
+               radial-gradient(circle at 10% 90%,rgba(47,183,232,.18),transparent 40%);
+    pointer-events:none;
+  }
+  .hero .logo{
+    width:132px;height:132px;
+    border-radius:50%;
+    background:#fff;
+    padding:10px;
+    margin:0 auto 14px;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+    position:relative;
+  }
+  .hero .logo img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+  .hero h1{font-size:1.55rem;font-weight:800;margin-bottom:6px;position:relative}
+  .hero .en{
+    direction:ltr;
+    font-size:.8rem;letter-spacing:2px;
+    color:#bcd9ff;font-weight:600;
+    margin-bottom:14px;position:relative;
+  }
+  .hero .tagline{
+    display:inline-block;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.25);
+    padding:6px 20px;border-radius:999px;
+    font-size:.95rem;position:relative;
+  }
+
+  /* ---------- Instagram handle (text only) ---------- */
+  .ig-wrap{text-align:center;margin:-26px auto 30px;position:relative;z-index:2;padding:0 16px}
+  .ig-chip{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;color:var(--navy);
+    border:2px solid var(--cyan);
+    font-weight:800;font-size:1.02rem;
+    padding:12px 28px;border-radius:999px;
+    box-shadow:0 8px 22px rgba(35,47,125,.18);
+  }
+
+  /* ---------- Sections ---------- */
+  section{margin-bottom:34px}
+  .sec-title{
+    display:flex;align-items:center;gap:12px;
+    font-size:1.2rem;font-weight:800;color:var(--navy);
+    margin-bottom:16px;
+  }
+  .sec-title::before,.sec-title::after{
+    content:"";height:2px;flex:1;
+    background:linear-gradient(90deg,transparent,#c9d2ec);
+  }
+  .sec-title::after{background:linear-gradient(90deg,#c9d2ec,transparent)}
+  .sec-title .emoji{font-size:1.3rem}
+
+  /* ---------- Class cards ---------- */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{
+    background:var(--card);
+    border-radius:18px;
+    padding:18px 20px;
+    box-shadow:0 4px 16px rgba(35,47,125,.08);
+    border-top:4px solid var(--cyan);
+  }
+  .card h3{
+    color:var(--navy);font-size:1.05rem;font-weight:800;
+    margin-bottom:10px;display:flex;align-items:center;gap:8px;
+  }
+  .card ul{list-style:none}
+  .card li{
+    padding:3px 0;font-size:.92rem;color:var(--muted);
+    display:flex;align-items:center;gap:8px;
+  }
+  .card li::before{
+    content:"";width:7px;height:7px;border-radius:50%;
+    background:var(--cyan);flex:none;
+  }
+  .card.wide{grid-column:1/-1}
+
+  /* ---------- Contact ---------- */
+  .contact-card{
+    background:var(--card);border-radius:18px;
+    padding:22px;box-shadow:0 4px 16px rgba(35,47,125,.08);
+  }
+  .phone-row{
+    display:flex;align-items:center;gap:12px;
+    padding:12px 14px;border-radius:14px;
+    background:var(--cyan-light);
+    margin-bottom:10px;text-decoration:none;color:var(--ink);
+    transition:transform .15s ease;
+  }
+  .phone-row:active{transform:scale(.98)}
+  .phone-row .ico{
+    width:40px;height:40px;border-radius:12px;flex:none;
+    background:var(--navy);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  }
+  .phone-row .num{direction:ltr;font-weight:700;font-size:1.05rem;letter-spacing:.5px}
+  .phone-row .lbl{font-size:.78rem;color:var(--muted)}
+  .address{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:14px;border-radius:14px;background:#f2f4fb;
+    font-size:.95rem;color:var(--ink);
+  }
+  .address .ico{
+    width:40px;height:40px;border-radius:12px;flex:none;
+    background:var(--cyan);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  }
+  .save-btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    background:var(--navy);color:#fff;text-decoration:none;
+    font-weight:800;font-size:.98rem;
+    padding:13px;border-radius:14px;margin-top:14px;
+    box-shadow:0 6px 18px rgba(35,47,125,.3);
+    transition:transform .15s ease;
+  }
+  .save-btn:active{transform:scale(.98)}
+
+  /* ---------- Poster ---------- */
+  .poster-box{
+    background:var(--card);border-radius:18px;padding:12px;
+    box-shadow:0 4px 16px rgba(35,47,125,.08);
+  }
+  .poster-box img{width:100%;border-radius:12px;display:block}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--navy-dark);color:#cdd6f4;
+    text-align:center;padding:22px 16px 26px;
+    border-radius:36px 36px 0 0;font-size:.85rem;
+    margin-top:10px;
+  }
+  footer .brand{color:#fff;font-weight:800;font-size:1rem;margin-bottom:4px}
+</style>
+</head>
+<body>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="logo"><img src="logo.png" alt="لوگوی آموزشگاه طلوع سعادت"></div>
+    <h1>آموزشگاه برتر طلوع سعادت</h1>
+    <div class="en">TOLUE SAADAT ACADEMY</div>
+    <div class="tagline">✨ آینده درخشان، از امروز شروع می‌شود ✨</div>
+  </header>
+
+  <!-- ===== Instagram handle ===== -->
+  <div class="ig-wrap">
+    <div class="ig-chip">📸 اینستاگرام:&nbsp;<span dir="ltr">Academy.tolue.saadat</span></div>
+  </div>
+
+  <main class="container">
+
+
+    <!-- ===== Poster ===== -->
+    <section>
+      <div class="sec-title"><span class="emoji">🖼️</span> پوستر آموزشگاه <span class="emoji">🖼️</span></div>
+      <div class="poster-box">
+        <img src="poster.jpg" alt="پوستر لیست کلاس‌های آموزشگاه طلوع سعادت" loading="lazy">
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section>
+      <div class="sec-title"><span class="emoji">📞</span> ارتباط با ما <span class="emoji">📞</span></div>
+      <div class="contact-card">
+        <a class="phone-row" href="tel:+989125081994">
+          <span class="ico">📱</span>
+          <span><span class="num">۰۹۱۲۵۰۸۱۹۹۴</span><br><span class="lbl">همراه اول — تماس مستقیم</span></span>
+        </a>
+        <a class="phone-row" href="tel:+989013243727">
+          <span class="ico">📱</span>
+          <span><span class="num">۰۹۰۱۳۲۴۳۷۲۷</span><br><span class="lbl">همراه — تماس مستقیم</span></span>
+        </a>
+        <a class="phone-row" href="tel:+982133495486">
+          <span class="ico">☎️</span>
+          <span><span class="num">۰۲۱-۳۳۴۹۵۴۸۶</span><br><span class="lbl">تلفن ثابت آموزشگاه</span></span>
+        </a>
+        <div class="address">
+          <span class="ico">📍</span>
+          <span><strong>آدرس:</strong> مشیریه، خیابان بیست متری اعظم، نبش کوچه علی‌اکبر مقیسه، <strong>آکادمی برتر طلوع سعادت</strong></span>
+        </div>
+        <a class="save-btn" href="contact.vcf" download="tolue-saadat.vcf">📇 ذخیره اطلاعات آموزشگاه در مخاطبین</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="brand">آموزشگاه برتر طلوع سعادت</div>
+    <div>آینده درخشان، از امروز شروع می‌شود..</div>
+  </footer>
+
+</body>
+</html>
